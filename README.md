@@ -63,7 +63,20 @@ The car models were made by the artists below and adapted for this game. Each on
 - [2023 Chevrolet Corvette Z06](https://sketchfab.com/3d-models/2023-chevrolet-corvette-z06-d2a8b148b1824f338d762ad3f101a906) by Ddiaz Design (https://sketchfab.com/ddiaz-design), CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
 - [2025 Chevrolet Corvette ZR1](https://sketchfab.com/3d-models/2025-chevrolet-corvette-zr1-9df7e489a49c4820b09d3fdde7271e78) by Ddiaz Design (https://sketchfab.com/ddiaz-design), CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-Engine recording by [qubodup](https://opengameart.org/content/car-engine-loop-96khz-4s), CC BY 3.0, altered. Drawn with [three.js](https://threejs.org), MIT.
+Engine recordings, all cut, levelled and looped for this game:
+
+- [Shelby GT500](https://www.youtube.com/watch?v=Zc3gxBIXnXU) by LUNI Classic Cars, CC BY 3.0
+- [Volkswagen Beetle 1300](https://www.youtube.com/watch?v=6eRGDPTtxYI) by LUNI Classic Cars, CC BY 3.0
+- [Ferrari 458 Speciale](https://www.youtube.com/watch?v=nltPXKAN6BI) by TvdL Films, CC BY 3.0
+- [Lamborghini Gallardo](https://www.youtube.com/watch?v=C-oenmi1FZE) by FiExhaust, CC BY 3.0
+- [BMW M3](https://www.youtube.com/watch?v=ORJ68Rs1OSI) by FiExhaust, CC BY 3.0
+- [Ferrari F12](https://www.youtube.com/watch?v=tsqLnXjDGW4) by NOVITEC, CC BY 3.0
+- [Alfa Romeo Giulia Quadrifoglio](https://www.youtube.com/watch?v=rRDq2o21i_g) by 9000 Giri, Elaborazioni Auto Sportive, CC BY 3.0
+- [Lotus Elise](https://www.youtube.com/watch?v=uHTdmWRS1nM) by A Common Thread, CC BY 3.0
+- [Porsche Cayman S](https://commons.wikimedia.org/wiki/File:2006_Porsche_Cayman_S_engine_sound.wav) by John64, CC BY-SA 3.0; the changed version in model/engines.js (f6) is under the same licence
+- [Car Engine Loop 96kHz, 4s](https://opengameart.org/content/car-engine-loop-96khz-4s) by qubodup, CC BY 3.0
+
+Drawn with [three.js](https://threejs.org), MIT.
 
 ## Rights
 
@@ -71,4 +84,4 @@ Engine recording by [qubodup](https://opengameart.org/content/car-engine-loop-96
 
 This covers the game's own code, design and text. You may play the game and share its link. You may not copy, change, republish or sell the code, or any part of it, without written permission. That this repository can be seen by everyone does not give permission to use it, apart from what GitHub's own terms allow on GitHub.
 
-It does not cover the work of others. The car models (including the changes made to them for this game), the engine recording, the landscapes and three.js keep the licences their makers gave them, listed in README.md, in the game's credits and in vendor/build/LICENSE. Nothing here limits what those licences allow.
+It does not cover the work of others. The car models (including the changes made to them for this game), the engine recordings, the landscapes and three.js keep the licences their makers gave them, listed in README.md, in the game's credits and in vendor/build/LICENSE. Nothing here limits what those licences allow.
